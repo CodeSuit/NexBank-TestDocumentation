@@ -3,7 +3,7 @@
 - **Version:** 1.0
 - **Last updated:** 2026-11-26
 - **Status:** Draft – source review; runtime verification pending
-- **Evidence:** Uploaded `NexBank(4).zip`
+- **Evidence:** mynex.runasp.net`
 
 ## Purpose
 Enterprise technical, functional, architecture, database, API, security and QA documentation for the uploaded NexBank source.
